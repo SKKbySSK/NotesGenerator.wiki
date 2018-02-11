@@ -5,7 +5,8 @@
 わざわざコードを書き換える予定はないのでバグとか見つかってもあんま対応しないかもしれません
 以下のzipファイルを解凍してどうぞ
 
-"ダウンロード(53.2MB)":http://ksprogram.mods.jp/Software/Archived/NotesPlayer.zip
+"ダウンロード":http://ksprogram.mods.jp/Software/Archived/NotesPlayer.zip
+(53.2MB)
 
 あとソースコードみたい方もご自由に閲覧ください
 まぁ徹夜で作ったのでハード＆スパゲッティコードがいくつか見つかるかもしれないですがそこはご了承を
